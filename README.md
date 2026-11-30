@@ -1,6 +1,6 @@
 # Student Success Hub
 
-**Team:** Anderson Peterkin and Azaevion Neal  
+**Team:** Anderson Peterkin and Azaevion Neal and Jordan Geddie  
 **Course:** Software Engineering  
 **Project type:** Cloud-based student productivity web application
 **GitHub repository url:** https://student-success-hub-9sqm.onrender.com 
